@@ -7,7 +7,7 @@ Many styling related legacy properties (e.g. background, borderType, fontType) h
 The suite of components currently features
 
 - [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
-- Calendar
+- [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
 - Inline Calendar
 - Check Box
 - Choice Group (Radio button)
