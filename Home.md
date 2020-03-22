@@ -1,3 +1,22 @@
-Welcome to the bootstrapcomponents wiki!
+## Welcome to the bootstrapcomponents wiki!
 
-A set of components based on the bootstrap css, intended to be used together with the 12grid layout package (please install that package as well). You can build a responsive layout for your form using this combination or components and layouts.
+Bootstrap components are a complete set of UI components based on the bootstrap CSS. While the Servoy default components can be used in all of Servoy's deployment flavors (Smart, Web and NG Client), bootstrap components are NG Client only components. They are optimized to be used in a browser only environment and can be used in responsive layouts. 
+
+Many styling related legacy properties (e.g. background, borderType, fontType) have been removed as they can be more easily applied using CSS. On the other hand, many bootstrap components offer capabilities that only work in a browser environment. For NG Client only development, bootstrap component should be preferred over Servoy default components.
+
+The suite of components currently features
+
+- [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
+- Calendar
+- Inline Calendar
+- Check Box
+- Choice Group (Radio button)
+- Combobox
+- Data List
+- Image Media
+- Label
+- Tabless panel
+- Tab panel
+- Text area
+- Text box
+- Type ahead
