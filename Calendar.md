@@ -1,0 +1,56 @@
+Calendar input field with date picker
+
+Table of contents
+* [Calendar key bindings](#calendar-key-bindings)
+* [Calendar properties](#calendar-properties)
+* [Calendar events](#calendar-events)
+* [Calendar API](#calendar-api)
+
+## Calendar key bindings
+
+The Calendar offers a few key bindings to allow a user to set or change a date by simply hitting a key:
+
+| Key | Result 
+| :--------- |:--------------|
+| Numpad + | Adds one day |
+| Numpad - | Substracts one day |
+| t | Today|
+| y | Yesterday |
+| b | Beginning of the month|
+| e | End of the month |
+
+## Calendar properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| dataProvider | dataprovider | | The dataprovider (a date column or variable) |
+| enabled | Boolean | true | Whether the component is enabled or not; blocks onAction, onDataChange events. |
+| format | String | | A format string that can be used to format the display value and to provide a format of data entry |
+| pickerOnly | Boolean | false | Whether to only allow data entry through the date picker or not |
+| placeholderText | String | | An optional placeholder text shown when no value is set yet |
+| readOnly | Boolean | false | Whether the component is read only or not; blocks onAction, onDataChange events. |
+| selectOnEnter | Boolean | false | Whether the whole content is selected when the field gets focus |
+| styleClass | String | | Style class of this calendar |
+| tabSeq | Number | | Tab sequence index of the form |
+| toolTipText | String | | Tooltip text shown when hovering over the calendar (i18n is supported) |
+| visible | Boolean | | Whether the calendar is visible or not |
+
+## Calendar events
+
+| Event | Parameters | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onAction | event:JSEvent | | Fired when the enter key is hit |
+| onDataChange | oldValue:Date, newValue:Date, event:JSEvent | Boolean | Fired when the value is changed |
+| onFocusGained | event:JSEvent | | Fired when the calendar gets focus |
+| onFocusLost | event:JSEvent | | Fired when the calendar loses focus |
+
+## Calendar API
+
+| Method | Parameters | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| requestFocus | | | Sets the focus to this calendar. |
+| disableDates | dateArray:Date[], keepInvalid:Boolean | | Sets a list of dates that cannot be selected in the picker |
+| disableDays | dayArray:Number[], keepInvalid:Boolean | | Sets a list of days that cannot be selected in the picker |
+| setMinMaxDate | minDate:Date, maxDate:Date, keepInvalid:Boolean | | Sets the minimum and maximum date that can be selected in the picker |
