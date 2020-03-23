@@ -42,7 +42,7 @@ Value list driven drop down
 ## Label
 ## [Tabless panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tabless-panel)
 
-Tabless panel allows to show another form inside a panel on a form
+Shows another form inside a panel on a form
 
 ## Tab panel
 ## Text area
