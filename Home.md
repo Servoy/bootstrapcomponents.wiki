@@ -19,7 +19,12 @@ Date picker component
 
 ![Inline Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/images/calendar_inline.png)
 
-## Check Box
+## [CheckBox](https://github.com/Servoy/bootstrapcomponents/wiki/Checkbox)
+
+Simple checkbox component
+
+![CheckBox](https://github.com/Servoy/bootstrapcomponents/wiki/images/checkbox.png)
+
 ## Choice Group (Radio button)
 ## Combobox
 ## Data List
