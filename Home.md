@@ -31,7 +31,12 @@ Choice group for either/or or multiple selections of predefined values
 
 ![Choice Group](https://github.com/Servoy/bootstrapcomponents/wiki/images/choicegroup.png)
 
-## Combobox
+## [Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/Combobox)
+
+Value list driven drop down
+
+![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
+
 ## Data List
 ## Image Media
 ## Label
