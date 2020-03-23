@@ -37,7 +37,7 @@ The component has the following properties:
 | styleClass | String | | Style class of this calendar |
 | tabSeq | Number | | Tab sequence index of the form |
 | toolTipText | String | | Tooltip text shown when hovering over the calendar (i18n is supported) |
-| visible | Boolean | | Whether the calendar is visible or not |
+| visible | Boolean | true | Whether the calendar is visible or not |
 
 ## Calendar events
 
