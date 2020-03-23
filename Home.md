@@ -40,7 +40,7 @@ Value list driven drop down
 ## Data List
 ## Image Media
 ## Label
-## Tabless panel
+## [Tabless panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tabless-panel)
 ## Tab panel
 ## Text area
 ## [Text box](https://github.com/Servoy/bootstrapcomponents/wiki/TextBox)
