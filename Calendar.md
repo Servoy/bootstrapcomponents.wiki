@@ -1,5 +1,7 @@
 Calendar input field with date picker
 
+![Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/images/calendar.png)
+
 Table of contents
 * [Calendar key bindings](#calendar-key-bindings)
 * [Calendar properties](#calendar-properties)
