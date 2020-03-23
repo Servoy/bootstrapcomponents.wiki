@@ -41,6 +41,9 @@ Value list driven drop down
 ## Image Media
 ## Label
 ## [Tabless panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tabless-panel)
+
+Tabless panel allows to show another form inside a panel on a form
+
 ## Tab panel
 ## Text area
 ## [Text box](https://github.com/Servoy/bootstrapcomponents/wiki/TextBox)
