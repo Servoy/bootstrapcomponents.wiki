@@ -25,7 +25,12 @@ Simple checkbox component
 
 ![CheckBox](https://github.com/Servoy/bootstrapcomponents/wiki/images/checkbox.png)
 
-## Choice Group (Radio button)
+## Choice Group (Radio button or multi select checkbox)
+
+Choice group for either/or or multiple selections of predefined values
+
+![Choice Group](https://github.com/Servoy/bootstrapcomponents/wiki/images/choicegroup.png)
+
 ## Combobox
 ## Data List
 ## Image Media
