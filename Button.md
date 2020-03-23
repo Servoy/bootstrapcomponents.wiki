@@ -17,7 +17,7 @@ The component has the following properties:
 | styleClass | String | "btn btn-default" | Button style class, typically one of the bootstrap button classes (e.g. "btn btn-primary") |
 | text | String | | The text shown for the button (i18n is supported) |
 | toolTipText | String | | Tooltip text shown when hovering over the button (i18n is supported) |
-| visible | Boolean | | Whether the button is visible or not |
+| visible | Boolean | true | Whether the button is visible or not |
 
 ## Button events
 
