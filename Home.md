@@ -8,7 +8,7 @@ The suite of components currently features
 
 - [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
 - [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
-- Inline Calendar
+- [Inline Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Inline Calendar)
 - Check Box
 - Choice Group (Radio button)
 - Combobox
