@@ -39,6 +39,8 @@ The component has the following properties:
 
 ## Calendar events
 
+The component allows to attach handlers for the following events:
+
 | Event | Parameters | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onAction | event:JSEvent | | Fired when the enter key is hit |
@@ -47,6 +49,8 @@ The component has the following properties:
 | onFocusLost | event:JSEvent | | Fired when the calendar loses focus |
 
 ## Calendar API
+
+The component offers the following API methods:
 
 | Method | Parameters | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
