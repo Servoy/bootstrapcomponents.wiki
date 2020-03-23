@@ -6,17 +6,17 @@ Many styling related legacy properties (e.g. background, borderType, fontType) h
 
 The suite of components currently features
 
-- [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
-- [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
-- [Inline Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Inline-Calendar)
-- Check Box
-- Choice Group (Radio button)
-- Combobox
-- Data List
-- Image Media
-- Label
-- Tabless panel
-- Tab panel
-- Text area
-- Text box
-- Type ahead
+## [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
+## [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
+## [Inline Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Inline-Calendar)
+## Check Box
+## Choice Group (Radio button)
+## Combobox
+## Data List
+## Image Media
+## Label
+## Tabless panel
+## Tab panel
+## Text area
+## Text box
+## Type ahead
