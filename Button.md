@@ -21,6 +21,8 @@ The component has the following properties:
 
 ## Button events
 
+The component allows to attach handlers for the following events:
+
 | Event | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onAction | event:JSEvent | | Fired when the button is clicked |
@@ -28,6 +30,8 @@ The component has the following properties:
 | onRightClick | event:JSEvent | | Fired when the button is right clicked |
 
 ## Button API
+
+The component offers the following API methods:
 
 | Method | Params | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
