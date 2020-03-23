@@ -17,7 +17,7 @@ The component has the following properties:
 | enabled | Boolean | true | Whether the component is enabled or not; blocks onAction, onDataChange events. |
 | styleClass | String | | Style class of this calendar |
 | toolTipText | String | | Tooltip text shown when hovering over the calendar (i18n is supported) |
-| visible | Boolean | | Whether the calendar is visible or not |
+| visible | Boolean | true | Whether the calendar is visible or not |
 
 ## Inline calendar events
 
