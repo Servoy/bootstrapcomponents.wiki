@@ -38,5 +38,5 @@ Choice group for either/or or multiple selections of predefined values
 ## Tabless panel
 ## Tab panel
 ## Text area
-## Text box
+## [Text box](https://github.com/Servoy/bootstrapcomponents/wiki/TextBox)
 ## Type ahead
