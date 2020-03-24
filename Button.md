@@ -1,4 +1,4 @@
-Plain Button component.
+# Button component
 
 Table of contents
 * [Button properties](#button-properties)
