@@ -44,7 +44,7 @@ Value list driven drop down
 
 Shows another form inside a panel on a form
 
-## [Tab panel]
+## [Tab panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tab-panel)
 
 Show several forms inside a panel on a form
 
