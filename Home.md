@@ -10,7 +10,7 @@ The suite of components currently features
 
 You guessed it
 
-![Button](https://github.com/Servoy/bootstrapcomponents/wiki/images/button.png)
+[![Button](https://github.com/Servoy/bootstrapcomponents/wiki/images/button.png)](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
 
 ## [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
 
