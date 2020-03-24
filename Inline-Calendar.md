@@ -1,3 +1,5 @@
+# Inline calendar component
+
 Inline calendar shows the date picker of the [calendar component](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar) directly in the form. The user cannot manually enter a date, just select from the picker.
 
 ![Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/images/calendar_inline.png)
