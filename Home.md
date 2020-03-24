@@ -55,7 +55,12 @@ Show several forms inside a panel on a form
 
 ![Tab panel](https://github.com/Servoy/bootstrapcomponents/wiki/images/tabpanel.png)
 
-## Text area
+## [Text area](https://github.com/Servoy/bootstrapcomponents/wiki/Text-area)
+
+A multi-line text field
+
+![Text area](https://github.com/Servoy/bootstrapcomponents/wiki/images/textarea.png)
+
 ## [Text box](https://github.com/Servoy/bootstrapcomponents/wiki/TextBox)
 
 A text field
