@@ -1,4 +1,4 @@
-Tabless panel component
+# Tabless panel component
 
 The tabless panel allows to show another (possibly related) form inside a panel on a form.
 
