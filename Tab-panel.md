@@ -2,6 +2,8 @@ Tab panel component
 
 The tab panel is used to show a number of sub forms in a form.
 
+![Tab panel](https://github.com/Servoy/bootstrapcomponents/wiki/images/tabpanel.png)
+
 Table of contents
 * [Tab panel properties](#combobox-properties)
 * [Tab panel events](#combobox-events)
