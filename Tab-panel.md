@@ -1,4 +1,4 @@
-Tab panel component
+# Tab panel component
 
 The tab panel is used to show a number of sub forms in a form.
 
