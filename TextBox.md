@@ -1,4 +1,4 @@
-Text box component
+# Text box component
 
 Shows a dataprovider in an editable text box.
 
