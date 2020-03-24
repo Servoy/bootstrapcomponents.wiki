@@ -1,5 +1,9 @@
 # Button component
 
+Just that!
+
+![Button](https://github.com/Servoy/bootstrapcomponents/wiki/images/button.png)
+
 Table of contents
 * [Button properties](#button-properties)
 * [Button events](#button-events)
