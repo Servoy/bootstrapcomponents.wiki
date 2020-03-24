@@ -39,10 +39,10 @@ The component offers the following API methods:
 
 | Method | Parameters | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| addTab | form:form, tabText:String, index:Number| [tab](#tab-type) | Adds the given form as a new tab |
-| getTabAt | index:Number| [tab](#tab-type) | Returns the tab at the given tab index (0 based) |
-| removeTabAt | index:Number| | Removes the tab at the given tab index (0 based) |
-| selectTabAt | index:Number| | Selects (shows) the tab at the given tab index (0 based) |
+| addTab | form:form, tabText:String, [index:Number]| [tab](#tab-type) | Adds the given form as a new tab |
+| getTabAt | index:Number| [tab](#tab-type) | Returns the tab at the given tab index (1 based) |
+| removeTabAt | index:Number| | Removes the tab at the given tab index (1 based) |
+| selectTabAt | index:Number| | Selects (shows) the tab at the given tab index (1 based) |
 
 ### Tab type
 
@@ -52,9 +52,9 @@ Tab is a custom type of the tab panel component holding properties of a single t
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | containedForm | form | | The form shown in the tab |
 | disabled | Boolean | false | Whether that tab is enabled or not |
-| hideCloseIcon | Boolean | false | Whether a close icon is shown or not |
+| hideCloseIcon | Boolean | false | Whether a close icon is shown or not (only applicable when `showTabCloseIcon` is set to `true`) |
 | iconStyleClass | styleclass | | Style class for the tab's icon |
 | imageMedia | media | | Image to be drawn in tab header |
 | name | String | | A name for this tab |
 | relationName | relation | | Optional relation for the form to be shown |
-| text | String | | The tab's text (i18n and custom html supported) |
+| text | String | | The tab's text (i18n and custom HTML supported) |
