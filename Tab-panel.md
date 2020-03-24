@@ -6,6 +6,7 @@ Table of contents
 * [Tab panel properties](#combobox-properties)
 * [Tab panel events](#combobox-events)
 * [Tab panel API](#combobox-api)
+    * [Tab type](#tab-type)
 
 ## Tab panel properties
 
@@ -16,7 +17,7 @@ The component has the following properties:
 | closeIconStyleClass | styleclass | | Class to style the optional tab close icon |
 | containerStyleClass | styleclass | | Class to style the outer container |
 | height | Number | | The minimum height of the component |
-| showTabCloseIcon | Boolean | false | Whether the component should show an icon to allow to close a tab |
+| showTabCloseIcon | Boolean | false | Whether the component should show an icon to close a tab |
 | styleClass | String | | Style class of this component |
 | tabs | tab[] | | The tabs to be shown |
 | tabSeq | Number | | Tab sequence index of the form |
@@ -38,7 +39,22 @@ The component offers the following API methods:
 
 | Method | Parameters | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| addTab | form:form, tabText:String, index:Number| tab | Adds the given form as a new tab |
-| getTabAt | index:Number| tab | Returns the tab at the given tab index (0 based) |
+| addTab | form:form, tabText:String, index:Number| [tab](#tab-type) | Adds the given form as a new tab |
+| getTabAt | index:Number| [tab](#tab-type) | Returns the tab at the given tab index (0 based) |
 | removeTabAt | index:Number| | Removes the tab at the given tab index (0 based) |
 | selectTabAt | index:Number| | Selects (shows) the tab at the given tab index (0 based) |
+
+### Tab type
+
+Tab is a custom type of the tab panel component holding properties of a single tab of the panel:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| containedForm | form | | The form shown in the tab |
+| disabled | Boolean | false | Whether that tab is enabled or not |
+| hideCloseIcon | Boolean | false | Whether a close icon is shown or not |
+| iconStyleClass | styleclass | | Style class for the tab's icon |
+| imageMedia | media | | Image to be drawn in tab header |
+| name | String | | A name for this tab |
+| relationName | relation | | Optional relation for the form to be shown |
+| text | String | | The tab's text (i18n and custom html supported) |
