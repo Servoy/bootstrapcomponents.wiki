@@ -52,4 +52,9 @@ Show several forms inside a panel on a form
 
 ## Text area
 ## [Text box](https://github.com/Servoy/bootstrapcomponents/wiki/TextBox)
+
+A text field
+
+![Text box](https://github.com/Servoy/bootstrapcomponents/wiki/images/textbox.png)
+
 ## Type ahead
