@@ -1,4 +1,4 @@
-Simple checkbox component
+# Simple checkbox component
 
 ![Checkbox](https://github.com/Servoy/bootstrapcomponents/wiki/images/checkbox.png)
 
