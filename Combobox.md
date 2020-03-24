@@ -1,4 +1,4 @@
-Combobox group component
+# Combobox group component
 
 ![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
