@@ -1,4 +1,4 @@
-Choice group component
+# Choice group component
 
 ![Choice group](https://github.com/Servoy/bootstrapcomponents/wiki/images/choicegroup.png)
 
