@@ -1,4 +1,4 @@
-Calendar input field with date picker
+# Calendar input field with date picker
 
 ![Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/images/calendar.png)
 
