@@ -7,6 +7,11 @@ Many styling related legacy properties (e.g. background, borderType, fontType) h
 The suite of components currently features
 
 ## [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
+
+You guessed it
+
+![Button](https://github.com/Servoy/bootstrapcomponents/wiki/images/button.png)
+
 ## [Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Calendar)
 
 Date entry component with a user friendly date picker
