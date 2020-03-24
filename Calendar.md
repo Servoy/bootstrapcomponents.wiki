@@ -31,7 +31,7 @@ The component has the following properties:
 | enabled | Boolean | true | Whether the component is enabled or not; blocks onAction, onDataChange events. |
 | format | String | | A format string that can be used to format the display value and to provide a format of data entry |
 | pickerOnly | Boolean | false | Whether to only allow data entry through the date picker or not |
-| placeholderText | String | | An optional placeholder text shown when no value is set yet |
+| placeholderText | String | | An optional placeholder text shown when no value is set yet (i18n supported) |
 | readOnly | Boolean | false | Whether the component is read only or not; blocks onAction, onDataChange events. |
 | selectOnEnter | Boolean | false | Whether the whole content is selected when the field gets focus |
 | styleClass | String | | Style class of this calendar |
