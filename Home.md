@@ -44,7 +44,12 @@ Value list driven drop down
 
 ## Data List
 ## Image Media
-## Label
+## [Label] https://github.com/Servoy/bootstrapcomponents/wiki/Label
+
+Simple label showing a text
+
+![Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/label.png)
+
 ## [Tabless panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tabless-panel)
 
 Shows another form inside a panel on a form
