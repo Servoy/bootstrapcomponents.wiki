@@ -67,7 +67,7 @@ A text field
 
 ![Text box](https://github.com/Servoy/bootstrapcomponents/wiki/images/textbox.png)
 
-## Type ahead
+## [Type ahead](https://github.com/Servoy/bootstrapcomponents/wiki/TypeAhead)
 
 A text field with a valuelist, filtering out values matching user input
 
