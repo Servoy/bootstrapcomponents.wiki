@@ -1,0 +1,40 @@
+# Label component
+
+Simple label showing a text.
+
+![Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/label.png)
+
+The label text can be static text, a locale translated value when using i18n or dynamic content when %% tags are use to display values from dataproviders, aggregations or standard tags (e.g. %%selectedIndex%% as used in the screenshot above).
+
+Table of contents
+* [Label properties](#text-box-properties)
+* [Label box events](#text-box-events)
+* [Label box API](#text-box-api)
+
+## Label properties
+
+The component has the following properties:
+
+| Property   | Type          | Default       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| enabled | Boolean | true | Whether the field is enabled ot not |
+| labelFor | String | | The field to which this label belongs (when the field is hidden, the label will also be hidden) |
+| showAs | String | html | Whether the label should show the text as is (`text`), as sanitized HTML (`html`) or trusted, unsanitized HTML (`trusted_html`) |
+| styleClass | styleclass| | CSS style class for this component |
+| tabSeq | Number | | Tab sequence index of the form |
+| tooltipText | String | | Tooltip text shown when hovering over the component (i18n is supported) |
+| visible | Boolean | | Whether the component is visible or not |
+
+## Label events
+
+The component allows to attach handlers for the following events:
+
+| Event | Parameters | Return       | Description
+| :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
+| onAction | event:JSEvent | | Fired when the component is clicked on |
+| onDoubleClick | event:JSEvent | | Fired when the component is double clicked on |
+| onRightClick | event:JSEvent | | Fired when the omponent is right clicked on |
+
+## Label API
+
+The component currently has no API methods.
