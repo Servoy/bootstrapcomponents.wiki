@@ -25,8 +25,9 @@ The component has the following properties:
 | inputType | String | text | Attribute to control how the browser renders the component (see [Using HTML5 input types](#using-html5-input-types)) |
 | placeholderText | String | | An optional placeholder text shown when no value is set yet (i18n supported) |
 | selectOnEnter | Boolean | false | Whether the whole content is selected when the field gets focus |
+| styleClass | styleclass| | CSS style class for this component |
 | tabSeq | Number | | Tab sequence index of the form |
-| tooltipText | String | | Tooltip text shown when hovering over the calendar (i18n is supported) |
+| tooltipText | String | | Tooltip text shown when hovering over the component (i18n is supported) |
 | visible | Boolean | | Whether the component is visible or not |
 
 ## Text box events
