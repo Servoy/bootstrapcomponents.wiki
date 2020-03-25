@@ -43,8 +43,10 @@ Value list driven drop down
 ![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
 ## Data List
+
 ## Image Media
-## [Label] https://github.com/Servoy/bootstrapcomponents/wiki/Label
+
+## [Label](https://github.com/Servoy/bootstrapcomponents/wiki/Label)
 
 Simple label showing a text
 
