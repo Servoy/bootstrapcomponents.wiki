@@ -38,9 +38,9 @@ The component allows to attach handlers for the following events:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | onAction | event:JSEvent | | Fired when the enter key is hit |
 | onDataChange | oldValue:Date, newValue:Date, event:JSEvent | Boolean | Fired when the value is changed |
-| onFocusGained | event:JSEvent | | Fired when the calendar gets focus |
-| onFocusLost | event:JSEvent | | Fired when the calendar loses focus |
-| onRightClick | event:JSEvent | | Fired when the user right clicks |
+| onFocusGained | event:JSEvent | | Fired when the component gets focus |
+| onFocusLost | event:JSEvent | | Fired when the component loses focus |
+| onRightClick | event:JSEvent | | Fired when the component right clicks |
 
 ## Text box API
 
