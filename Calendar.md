@@ -44,7 +44,7 @@ Each button in the calendar has a tooltip. The default tooltips for the buttons 
 To enable the i18n messages for the tooltips of the buttons, the following keys(with messages) should be added into the i18n table in servoy developer:
 "servoy.datetimepicker.today", "servoy.datetimepicker.clear", "servoy.datetimepicker.close", "servoy.datetimepicker.selectmonth", "servoy.datetimepicker.prevmonth", "servoy.datetimepicker.nextmonth", "servoy.datetimepicker.selectyear", "servoy.datetimepicker.prevyear", "servoy.datetimepicker.nextyear",		"servoy.datetimepicker.selectdecade", "servoy.datetimepicker.prevdecade", "servoy.datetimepicker.nextdecade",			"servoy.datetimepicker.prevcentury", "servoy.datetimepicker.nextcentury", "servoy.datetimepicker.pickhour", "servoy.datetimepicker.incrementhour", "servoy.datetimepicker.decrementhour", "servoy.datetimepicker.pickminute", "servoy.datetimepicker.incrementminute", "servoy.datetimepicker.decrementminute", "servoy.datetimepicker.picksecond", "servoy.datetimepicker.incrementsecond", "servoy.datetimepicker.decrementsecond", "servoy.datetimepicker.toggleperiod", "servoy.datetimepicker.selecttime"
 
-These keys are also used for servoy default calendar and bootstrap calendar in line.
+These keys are also used for Servoy-Default-Calendar and [Inline-Calendar](https://github.com/Servoy/bootstrapcomponents/wiki/Inline-Calendar). 
 
 ## Calendar events
 
