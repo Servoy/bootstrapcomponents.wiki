@@ -40,6 +40,7 @@ The component has the following properties:
 | visible | Boolean | true | Whether the calendar is visible or not |
 
 The default tooltips are the following: http://eonasdan.github.io/bootstrap-datetimepicker/Options/#tooltips.
+
 For users that want to have i18n messages, the following keys should be added into the i18n table in servoy developer:
 "servoy.datetimepicker.today", "servoy.datetimepicker.clear", "servoy.datetimepicker.close", "servoy.datetimepicker.selectmonth", "servoy.datetimepicker.prevmonth", "servoy.datetimepicker.nextmonth", "servoy.datetimepicker.selectyear", "servoy.datetimepicker.prevyear", "servoy.datetimepicker.nextyear",		"servoy.datetimepicker.selectdecade", "servoy.datetimepicker.prevdecade", "servoy.datetimepicker.nextdecade",			"servoy.datetimepicker.prevcentury", "servoy.datetimepicker.nextcentury", "servoy.datetimepicker.pickhour", "servoy.datetimepicker.incrementhour", "servoy.datetimepicker.decrementhour", "servoy.datetimepicker.pickminute", "servoy.datetimepicker.incrementminute", "servoy.datetimepicker.decrementminute", "servoy.datetimepicker.picksecond", "servoy.datetimepicker.incrementsecond", "servoy.datetimepicker.decrementsecond", "servoy.datetimepicker.toggleperiod", "servoy.datetimepicker.selecttime"
 
