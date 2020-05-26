@@ -16,7 +16,7 @@ The component has the following properties:
 | dataProvider | dataprovider | | The column or variable to provide the data for this label. |
 | enabled | Boolean | true | Whether the field is enabled or not |
 | format | format | | A format to format the data shown. |
-| imageStyleClass | String | | An icon style class property (glyphicon, material design or Font Awesome). For Font Awesome icons it is required to install the Font Awesome service from the Servoy Package Manager. |
+| imageStyleClass | String | | An icon style class property (glyphicon, material design or Font Awesome). For Font Awesome icons it is required to install the **Font Awesome service** from the Servoy Package Manager. |
 | labelFor | String | | The field to which this label belongs (when the field is hidden, the label will also be hidden) |
 | showAs | String | html | Whether the label should show the text as is (`text`), as sanitized HTML (`html`) or as trusted, unsanitized HTML (`trusted_html`) |
 | styleClass | styleclass| | CSS style class for this component |
