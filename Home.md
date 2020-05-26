@@ -42,9 +42,8 @@ Value list driven drop down
 
 ![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
-##Data Label (https://github.com/Servoy/bootstrapcomponents/wiki/Data-Label)
+## [Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/Data-Label)
 A label that can show dynamic text and possibly an image.
-
 
 ## Data List
 
