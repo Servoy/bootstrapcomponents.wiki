@@ -18,9 +18,11 @@ The component has the following properties:
 | Property   | Type          | Default       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | enabled | Boolean | true | Whether the field is enabled ot not |
+| imageStyleClass | String | |An icon style class property (glyphicon, material design or Font Awesome). For Font Awesome icons it is required to install the Font Awesome service from the Servoy Package Manager. |
 | labelFor | String | | The field to which this label belongs (when the field is hidden, the label will also be hidden) |
 | showAs | String | html | Whether the label should show the text as is (`text`), as sanitized HTML (`html`) or as trusted, unsanitized HTML (`trusted_html`) |
 | styleClass | styleclass| | CSS style class for this component |
+| styleClassExpression | dataprovider | | A column or calculation that provides the CSS style class for this component |
 | tabSeq | Number | | Tab sequence index of the form |
 | tooltipText | String | | Tooltip text shown when hovering over the component (i18n is supported) |
 | visible | Boolean | | Whether the component is visible or not |
