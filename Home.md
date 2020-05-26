@@ -45,6 +45,8 @@ Value list driven drop down
 ## [Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/Data-Label)
 A label that can show dynamic text and possibly an image.
 
+![Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/dataLabel.png)
+
 ## Data List
 
 ## Image Media
