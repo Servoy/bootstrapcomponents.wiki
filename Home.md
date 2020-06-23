@@ -47,7 +47,7 @@ A label that can show dynamic text and possibly an image.
 
 ![Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/dataLabel.png)
 
-## Native Data List(https://github.com/Servoy/bootstrapcomponents/wiki/Native-Data-List)
+## [Native Data List](https://github.com/Servoy/bootstrapcomponents/wiki/Native-Data-List)
 
 ## Image Media
 
