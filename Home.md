@@ -51,7 +51,7 @@ A label that can show dynamic text and possibly an image.
 
 ## Image Media
 
-## Combobox
+## [Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/Combobox)
 
 ## [Label](https://github.com/Servoy/bootstrapcomponents/wiki/Label)
 
