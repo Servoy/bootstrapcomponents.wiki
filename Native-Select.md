@@ -24,6 +24,8 @@ The component has the following properties:
 | toolTipText | String | | Tooltip text shown when hovering over the component (i18n is supported) |
 | valuelist | valuelist | | The value list which offers the values presented |
 | visible | Boolean | true | Whether the component is visible or not |
+| selectSize | Number | 1 | Maps to the 'size' attribute of the select and specifies the number of visible options in a drop-down list
+| multiselect | Boolean | false | Whether multiselect is used (usually in combination with selectSize > 1)
 
 ## Native Select events
 
