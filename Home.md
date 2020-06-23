@@ -45,8 +45,6 @@ A label that can show dynamic text and possibly an image.
 
 ![Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/dataLabel.png)
 
-## Image Media
-
 ## [Label](https://github.com/Servoy/bootstrapcomponents/wiki/Label)
 
 Simple label showing a text
