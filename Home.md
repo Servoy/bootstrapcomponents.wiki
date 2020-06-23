@@ -36,20 +36,22 @@ Choice group for either/or or multiple selections of predefined values
 
 ![Choice Group](https://github.com/Servoy/bootstrapcomponents/wiki/images/choicegroup.png)
 
-## [Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/Combobox)
+## [Native Select](https://github.com/Servoy/bootstrapcomponents/wiki/Native-Select)
 
 Value list driven drop down
 
-![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
+![Native Select](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
 ## [Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/Data-Label)
 A label that can show dynamic text and possibly an image.
 
 ![Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/images/dataLabel.png)
 
-## Data List
+## Native Data List(https://github.com/Servoy/bootstrapcomponents/wiki/Native-Data-List)
 
 ## Image Media
+
+## Combobox
 
 ## [Label](https://github.com/Servoy/bootstrapcomponents/wiki/Label)
 
