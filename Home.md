@@ -8,6 +8,8 @@ The suite of components currently features
 
 ## [Accordion Pane](https://github.com/Servoy/bootstrapcomponents/wiki/Accordion-Pane)
 
+Collapsible content panels
+
 ## [Button](https://github.com/Servoy/bootstrapcomponents/wiki/Button)
 
 You guessed it
@@ -40,6 +42,8 @@ Choice group for either/or or multiple selections of predefined values
 
 ## [Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/Combobox)
 
+Value list driven drop down
+
 ## [Data Label](https://github.com/Servoy/bootstrapcomponents/wiki/Data-Label)
 A label that can show dynamic text and possibly an image.
 
@@ -53,11 +57,13 @@ Simple label showing a text
 
 ## [Native Select](https://github.com/Servoy/bootstrapcomponents/wiki/Native-Select)
 
-Value list driven drop down
+Value list driven drop down using the html 'select' tag, useful for mobile apps to keep the native look and feel
 
 ![Native Select](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
 ## [Native Data List](https://github.com/Servoy/bootstrapcomponents/wiki/Native-Data-List)
+
+Value list driven drop down using the html 'datalist' tag, useful for mobile apps to keep the native look and feel
 
 ## [Tabless panel](https://github.com/Servoy/bootstrapcomponents/wiki/Tabless-panel)
 
