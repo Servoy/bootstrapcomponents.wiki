@@ -86,3 +86,5 @@ A text field
 A text field with a valuelist, filtering out values matching user input
 
 ![Type ahead](https://github.com/Servoy/bootstrapcomponents/wiki/images/typeahead.png)
+
+## [Accordion Pane](https://github.com/Servoy/bootstrapcomponents/wiki/Accordion-Pane)
