@@ -1,15 +1,15 @@
-# Combobox component
+# Native Select component
 
-![Combobox](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
+![Native Select](https://github.com/Servoy/bootstrapcomponents/wiki/images/combobox.png)
 
-The combobox offers values from a provided value list in a dropdown list. When the value list offers display and return values, the return value is returned to the dataprovider. Note that if your value list does not have the "Allow empty value" check set, a user won't be able to empty the field anymore.
+The Native Select offers values from a provided value list in a dropdown list. When the value list offers display and return values, the return value is returned to the dataprovider. Note that if your value list does not have the "Allow empty value" check set, a user won't be able to empty the field anymore.
 
 Table of contents
-* [Combobox properties](#combobox-properties)
-* [Combobox events](#combobox-events)
-* [Combobox API](#combobox-api)
+* [Native Select properties](#native-select-properties)
+* [Native Select events](#native-select-events)
+* [Native Select API](#native-select-api)
 
-## Combobox properties
+## Native Select properties
 
 The component has the following properties:
 
@@ -25,7 +25,7 @@ The component has the following properties:
 | valuelist | valuelist | | The value list which offers the values presented |
 | visible | Boolean | true | Whether the component is visible or not |
 
-## Combobox events
+## Native Select events
 
 The component allows to attach handlers for the following events:
 
@@ -36,7 +36,7 @@ The component allows to attach handlers for the following events:
 | onFocusGained | event:JSEvent | | Fired when the component gets focus |
 | onFocusLost | event:JSEvent | | Fired when the component loses focus |
 
-## Combobox API
+## Native Select API
 
 The component offers the following API methods:
 
