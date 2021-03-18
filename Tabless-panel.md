@@ -1,6 +1,7 @@
 # Tabless panel component
 
 The tabless panel allows to show another (possibly related) form inside a panel on a form.
+Starting with version 2021.06 the tabless panel component is deprecated and the replacement is Form Container from the Servoy Core package.
 
 The form inside the panel is shown when all of its data is fully loaded from the server. That might bring a short delay when it is shown again at a later point. When the form inside the panel does not have dynamic data (e.g. when it only contains buttons or another panel), that delay can be avoided by setting the `waitForData` property to false.
 
