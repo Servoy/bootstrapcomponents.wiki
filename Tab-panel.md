@@ -18,7 +18,7 @@ The component has the following properties:
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
 | closeIconStyleClass | styleclass | | Class to style the optional tab close icon |
 | containerStyleClass | styleclass | | Class to style the outer container |
-| height | Number | | The minimum height of the component |
+| height | String | | The minimum height of the component (used in responsive form). Can be 100% or a number (in pixels). |
 | showTabCloseIcon | Boolean | false | Whether the component should show an icon to close a tab |
 | styleClass | String | | Style class of this component |
 | tabs | tab[] | | The tabs to be shown |
