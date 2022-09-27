@@ -33,9 +33,12 @@ The component allows to attach handlers for the following events:
 
 | Event | Parameters | Return       | Description
 | :--------- |:--------------| :------------:| :-------------------------------------------------------------------|
-| onAction | event:JSEvent | | Fired when the component is clicked on |
-| onDoubleClick | event:JSEvent | | Fired when the component is double clicked on |
-| onRightClick | event:JSEvent | | Fired when the omponent is right clicked on |
+| onAction | event:JSEvent, dataTarget:string | | Fired when the component is clicked on |
+| onDoubleClick | event:JSEvent, dataTarget:string | | Fired when the component is double clicked on |
+| onRightClick | event:JSEvent, dataTarget:string | | Fired when the omponent is right clicked on |
+
+The dataTarget parameter allows to identify inner html elements. Adding a data-target attribute on such element (shown in label html),
+will make the event receive the value of the attribute.
 
 ## Label API
 
